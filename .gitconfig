@@ -1,0 +1,18 @@
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+[user]
+	name = Kimberly
+	email =
+	signingkey =
+[gpg]
+	format = ssh
+[commit]
+    gpgsign = true
+[credential "https://git.leeks.me"]
+	provider = generic
+	username = kim
+[credential]
+	helper = store
