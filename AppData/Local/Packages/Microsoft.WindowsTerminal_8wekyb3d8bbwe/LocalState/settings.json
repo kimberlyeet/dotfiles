@@ -1,0 +1,317 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": 
+    [
+        {
+            "command": 
+            {
+                "action": "sendInput",
+                "input": "\u0017"
+            },
+            "id": "User.sendInput.817164EE"
+        }
+    ],
+    "compatibility.allowHeadless": true,
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+    "initialCols": 155,
+    "keybindings": 
+    [
+        {
+            "id": "User.sendInput.817164EE",
+            "keys": "ctrl+backspace"
+        },
+        {
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": "Terminal.FindText",
+            "keys": "ctrl+shift+f"
+        },
+        {
+            "id": "Terminal.PasteFromClipboard",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "Terminal.DuplicatePaneAuto",
+            "keys": "alt+shift+d"
+        }
+    ],
+    "language": "en-US",
+    "newTabMenu": 
+    [
+        {
+            "allowEmpty": false,
+            "entries": 
+            [
+                {
+                    "icon": null,
+                    "profile": "{750d3de6-fd8b-5818-93c2-5716a0a65e81}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{490f24e5-20c4-5fca-b2c9-42056c1c4471}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{3879c3f1-1a59-5985-a594-e8ea56e71ae0}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{1d083a7f-7533-51d8-92c6-2277fbfcfa66}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{80a73a8c-1335-5a3a-8533-01fb53e8e297}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{f69c02cf-b937-5d78-8695-ec9d584a0c9f}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{750dd848-2acb-5f45-9204-295bc16941c1}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{bfd6f1f7-8775-5614-b57b-cd6b7af942eb}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{fe528047-d3c6-5bde-8758-c3fc29d9dcfd}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{6a3689eb-5981-580a-9f5e-4e8c621bc9df}",
+                    "type": "profile"
+                }
+            ],
+            "icon": "\ue80f",
+            "inline": "never",
+            "name": "Homelab",
+            "type": "folder"
+        },
+        {
+            "type": "separator"
+        },
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles": 
+    {
+        "defaults": {},
+        "list": 
+        [
+            {
+                "colorScheme": "Catppuccin Mocha",
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
+            },
+            {
+                "closeOnExit": "automatic",
+                "colorScheme": "Catppuccin Mocha",
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "experimental.retroTerminalEffect": false,
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
+            },
+            {
+                "altGrAliasing": true,
+                "antialiasingMode": "grayscale",
+                "closeOnExit": "automatic",
+                "colorScheme": "Catppuccin Mocha",
+                "commandline": "%SystemRoot%\\System32\\cmd.exe /c D:\\Programs\\PATH\\fconv.bat -q -f \"M:\" -m \"M:\\\\!sync\" F:\\\\Download\\\\deemix",
+                "cursorShape": "bar",
+                "experimental.retroTerminalEffect": false,
+                "font": 
+                {
+                    "face": "Cascadia Mono",
+                    "size": 12
+                },
+                "guid": "{3ddcf9ab-36b9-432d-aed8-ba1187ee3612}",
+                "hidden": false,
+                "historySize": 9001,
+                "icon": "C:\\Program Files\\foobar2000\\icons\\flac.ico",
+                "name": "Flac Converter",
+                "padding": "8, 8, 8, 8",
+                "snapOnInput": true,
+                "startingDirectory": "%USERPROFILE%",
+                "useAcrylic": false
+            },
+            {
+                "commandline": "C:\\WINDOWS\\system32\\wsl.exe --distribution-id {f41a5166-8c7a-4029-8320-bb2698a84ee9} --cd ~",
+                "font": 
+                {
+                    "face": "JetBrainsMono Nerd Font"
+                },
+                "guid": "{845c5ac8-789d-4017-babd-133ee2abe432}",
+                "hidden": false,
+                "icon": "D:\\Images\\.ico\\linux.png",
+                "name": "Debian WSL",
+                "pathTranslationStyle": "wsl",
+                "startingDirectory": "~"
+            },
+            {
+                "guid": "{946a62fd-77c4-5bd5-bf3f-150eda656daa}",
+                "hidden": false,
+                "name": "Developer Command Prompt for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{b4ec18ca-390c-5c50-b423-8cbf85d65a54}",
+                "hidden": false,
+                "name": "Developer PowerShell for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "commandline": "ssh.exe erinome",
+                "guid": "{750d3de6-fd8b-5818-93c2-5716a0a65e81}",
+                "icon": "D:\\Images\\.ico\\docker.png",
+                "name": "erinome",
+                "suppressApplicationTitle": true,
+                "tabTitle": "erinome"
+            },
+            {
+                "commandline": "ssh.exe bind9",
+                "guid": "{490f24e5-20c4-5fca-b2c9-42056c1c4471}",
+                "icon": "D:\\Images\\.ico\\debian-linux.png",
+                "name": "bind9",
+                "suppressApplicationTitle": true,
+                "tabTitle": "bind9"
+            },
+            {
+                "commandline": "ssh.exe pihole42",
+                "guid": "{3879c3f1-1a59-5985-a594-e8ea56e71ae0}",
+                "icon": "D:\\Images\\.ico\\debian-linux.png",
+                "name": "pihole42",
+                "suppressApplicationTitle": true,
+                "tabTitle": "pihole42"
+            },
+            {
+                "commandline": "ssh.exe truenas",
+                "guid": "{6a3689eb-5981-580a-9f5e-4e8c621bc9df}",
+                "icon": "D:\\Images\\.ico\\truenas.png",
+                "name": "TrueNAS",
+                "suppressApplicationTitle": true,
+                "tabTitle": "truenas"
+            },
+            {
+                "commandline": "ssh.exe actions-runner",
+                "guid": "{1d083a7f-7533-51d8-92c6-2277fbfcfa66}",
+                "icon": "D:\\Images\\.ico\\debian-linux.png",
+                "name": "actions-runner",
+                "suppressApplicationTitle": true,
+                "tabTitle": "actions-runner"
+            },
+            {
+                "commandline": "ssh.exe gamesrv",
+                "guid": "{80a73a8c-1335-5a3a-8533-01fb53e8e297}",
+                "icon": "D:\\Images\\.ico\\debian-linux.png",
+                "name": "gamesrv",
+                "suppressApplicationTitle": true,
+                "tabTitle": "gamesrv"
+            },
+            {
+                "commandline": "ssh.exe exit-node",
+                "guid": "{f69c02cf-b937-5d78-8695-ec9d584a0c9f}",
+                "icon": "D:\\Images\\.ico\\debian-linux.png",
+                "name": "exit-node",
+                "suppressApplicationTitle": true,
+                "tabTitle": "exit-node"
+            },
+            {
+                "commandline": "ssh.exe pikachu",
+                "guid": "{750dd848-2acb-5f45-9204-295bc16941c1}",
+                "icon": "D:\\Images\\.ico\\raspberry-pi.png",
+                "name": "PIkachu",
+                "suppressApplicationTitle": true,
+                "tabTitle": "pikachu"
+            },
+            {
+                "commandline": "ssh.exe moxxi",
+                "guid": "{bfd6f1f7-8775-5614-b57b-cd6b7af942eb}",
+                "icon": "D:\\Images\\.ico\\proxmox-light.png",
+                "name": "moxxi",
+                "suppressApplicationTitle": true,
+                "tabTitle": "moxxi"
+            },
+            {
+                "commandline": "ssh.exe pbs",
+                "guid": "{fe528047-d3c6-5bde-8758-c3fc29d9dcfd}",
+                "icon": "D:\\Images\\.ico\\proxmox-backup-server.png",
+                "name": "Proxmox Backup Server",
+                "suppressApplicationTitle": true,
+                "tabTitle": "Proxmox Backup Server"
+            }
+        ]
+    },
+    "schemes": 
+    [
+        {
+            "background": "#1E1E2E",
+            "black": "#45475A",
+            "blue": "#89B4FA",
+            "brightBlack": "#585B70",
+            "brightBlue": "#89B4FA",
+            "brightCyan": "#94E2D5",
+            "brightGreen": "#A6E3A1",
+            "brightPurple": "#F5C2E7",
+            "brightRed": "#F38BA8",
+            "brightWhite": "#A6ADC8",
+            "brightYellow": "#F9E2AF",
+            "cursorColor": "#F5E0DC",
+            "cyan": "#94E2D5",
+            "foreground": "#CDD6F4",
+            "green": "#A6E3A1",
+            "name": "Catppuccin Mocha",
+            "purple": "#F5C2E7",
+            "red": "#F38BA8",
+            "selectionBackground": "#585B70",
+            "white": "#BAC2DE",
+            "yellow": "#F9E2AF"
+        }
+    ],
+    "themes": 
+    [
+        {
+            "name": "Catppuccin Mocha",
+            "tab": 
+            {
+                "background": "#1E1E2EFF",
+                "iconStyle": "default",
+                "showCloseButton": "always",
+                "unfocusedBackground": null
+            },
+            "tabRow": 
+            {
+                "background": "#181825FF",
+                "unfocusedBackground": "#11111BFF"
+            },
+            "window": 
+            {
+                "applicationTheme": "dark",
+                "experimental.rainbowFrame": false,
+                "frame": null,
+                "unfocusedFrame": null,
+                "useMica": false
+            }
+        }
+    ],
+    "useAcrylicInTabRow": true
+}
