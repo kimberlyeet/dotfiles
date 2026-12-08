@@ -20,7 +20,7 @@ OMPLETION_WAITING_DOTS="%F{yellow}waiting...%f"
 
 DISABLE_UNTRACKED_FILES_DIRTY="true"
 
-HIST_STAMPS="yyyy/mm/dd"
+HIST_STAMPS="%y/%m/%d %T"
 
 plugins=(git)
 
