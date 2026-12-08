@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreCompact": [
+      {
+        "matcher": "manual|auto",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$HOME/.codex/session-export.py\" --hook --hook-output-dir \"$HOME/.codex/transcript-exports\" --max-chars 400,0 --no-dupe-collapse -nt",
+            "timeout": 120,
+            "statusMessage": "Exporting session transcript"
+          }
+        ]
+      }
+    ]
+  }
+}
