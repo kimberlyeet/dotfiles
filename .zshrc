@@ -16,7 +16,7 @@ zstyle ':omz:update' frequency 14
 
 ENABLE_CORRECTION="true"
 
-OMPLETION_WAITING_DOTS="%F{yellow}waiting...%f"
+COMPLETION_WAITING_DOTS="%F{yellow}waiting...%f"
 
 DISABLE_UNTRACKED_FILES_DIRTY="true"
 
@@ -35,7 +35,7 @@ export EDITOR='nvim'
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-export PATH="$PATH:/home/kim/.local/bin"
+export PATH="$PATH:$HOME/.local/bin:/usr/local/go/bin"
 
 alias ls="eza --group-directories-first"
 alias ll="eza --group-directories-first -l"
@@ -43,3 +43,5 @@ alias ll="eza --group-directories-first -l"
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+alias python=python3
