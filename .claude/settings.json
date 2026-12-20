@@ -60,7 +60,7 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "bash ~/.claude/statusline-command.sh",
+    "command": "/usr/bin/python3 \"$HOME/.claude/claude-statusline.py\"",
     "refreshInterval": 30
   },
   "enabledPlugins": {
@@ -68,7 +68,7 @@
   },
   "feedbackDrafts": "off",
   "spinnerTipsEnabled": false,
-  "clawdFileProgressEnabled": false,
+  "clawdFileProgressEnabled": true,
   "spinnerVerbs": {
     "mode": "append",
     "verbs": [
@@ -571,38 +571,45 @@
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "medium",
-      "autoCompactWindow": 300000
+      "autoCompactWindow": 400000
     },
     "claude-sonnet-5-5": {
-      "autoCompactWindow": 1000000
+      "autoCompactWindow": "auto"
     },
     "claude-fable-5-2": {
-      "autoCompactWindow": 1000000
+      "autoCompactWindow": "auto"
     },
     "claude-haiku-5-5": {
-      "autoCompactWindow": 1000000
+      "autoCompactWindow": "auto"
     },
     "claude-fable-5-1": {
-      "autoCompactWindow": 1000000
+      "autoCompactWindow": "auto"
     },
     "claude-sonnet-5": {
-      "autoCompactWindow": 1000000
+      "autoCompactWindow": "auto"
     },
     "claude-opus-5": {
-      "autoCompactWindow": 1000000
+      "autoCompactWindow": "auto"
     },
     "claude-fable-5": {
-      "autoCompactWindow": 1000000
+      "autoCompactWindow": "auto"
     },
     "claude-opus-4-8": {
-      "autoCompactWindow": 1000000
+      "autoCompactWindow": "auto"
     },
     "claude-opus-4-7": {
-      "autoCompactWindow": 1000000
+      "autoCompactWindow": "auto"
     }
   },
   "awaySummaryEnabled": false,
   "askUserQuestionTimeout": "never",
+  "pluginConfigs": {
+    "cc-plugin-agents-md@builtin": {
+      "options": {
+        "instructionFiles": "claude-md-and-agents-md"
+      }
+    }
+  },
   "prefersReducedMotion": false,
   "timeFormat": "24-hour",
   "theme": "dark-ansi",
@@ -613,14 +620,35 @@
   "autoContinueAtUsageLimit": true,
   "fileCheckpointingEnabled": true,
   "terminalProgressBarEnabled": true,
+  "remoteControlAtStartup": true,
   "inputNeededNotifEnabled": false,
   "agentPushNotifEnabled": false,
   "useAutoModeDuringPlan": false,
-  "pluginConfigs": {
-    "cc-plugin-agents-md@builtin": {
-      "options": {
-        "instructionFiles": "claude-md-and-agents-md"
-      }
-    }
+  "env": {
+    "CLAUDE_CODE_ENABLE_TELEMETRY": "1",
+
+    "OTEL_METRICS_EXPORTER": "otlp",
+    "OTEL_LOGS_EXPORTER": "otlp",
+    "OTEL_TRACES_EXPORTER": "none",
+
+    "OTEL_EXPORTER_OTLP_PROTOCOL": "http/protobuf",
+    "OTEL_EXPORTER_OTLP_ENDPOINT": "http://erinome:4318",
+    "OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE": "cumulative",
+
+    "OTEL_METRIC_EXPORT_INTERVAL": "10000",
+    "OTEL_LOGS_EXPORT_INTERVAL": "5000",
+
+    "OTEL_METRICS_INCLUDE_SESSION_ID": "true",
+    "OTEL_METRICS_INCLUDE_VERSION": "true",
+    "OTEL_METRICS_INCLUDE_ACCOUNT_UUID": "false",
+    "OTEL_METRICS_INCLUDE_REPOSITORY": "true",
+
+    "OTEL_RESOURCE_ATTRIBUTES": "host.name=themisto-wsl,user.alias=kimberly",
+
+    "OTEL_LOG_USER_PROMPTS": "0",
+    "OTEL_LOG_ASSISTANT_RESPONSES": "0",
+    "OTEL_LOG_TOOL_DETAILS": "0",
+    "OTEL_LOG_TOOL_CONTENT": "0",
+    "OTEL_LOG_RAW_API_BODIES": "0"
   }
 }
