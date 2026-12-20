@@ -151,7 +151,9 @@
                 "experimental.retroTerminalEffect": false,
                 "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
                 "hidden": false,
-                "name": "Command Prompt"
+                "name": "Command Prompt",
+                "opacity": 90,
+                "useAcrylic": true
             },
             {
                 "altGrAliasing": true,
@@ -218,72 +220,90 @@
                 "guid": "{490f24e5-20c4-5fca-b2c9-42056c1c4471}",
                 "icon": "D:\\Images\\.ico\\debian-linux.png",
                 "name": "bind9",
+                "opacity": 90,
                 "suppressApplicationTitle": true,
-                "tabTitle": "bind9"
+                "tabTitle": "bind9",
+                "useAcrylic": true
             },
             {
                 "commandline": "ssh.exe pihole42",
                 "guid": "{3879c3f1-1a59-5985-a594-e8ea56e71ae0}",
                 "icon": "D:\\Images\\.ico\\debian-linux.png",
                 "name": "pihole42",
+                "opacity": 90,
                 "suppressApplicationTitle": true,
-                "tabTitle": "pihole42"
+                "tabTitle": "pihole42",
+                "useAcrylic": true
             },
             {
                 "commandline": "ssh.exe truenas",
                 "guid": "{6a3689eb-5981-580a-9f5e-4e8c621bc9df}",
                 "icon": "D:\\Images\\.ico\\truenas.png",
                 "name": "TrueNAS",
+                "opacity": 90,
                 "suppressApplicationTitle": true,
-                "tabTitle": "truenas"
+                "tabTitle": "truenas",
+                "useAcrylic": true
             },
             {
                 "commandline": "ssh.exe actions-runner",
                 "guid": "{1d083a7f-7533-51d8-92c6-2277fbfcfa66}",
                 "icon": "D:\\Images\\.ico\\debian-linux.png",
                 "name": "actions-runner",
+                "opacity": 90,
                 "suppressApplicationTitle": true,
-                "tabTitle": "actions-runner"
+                "tabTitle": "actions-runner",
+                "useAcrylic": true
             },
             {
                 "commandline": "ssh.exe gamesrv",
                 "guid": "{80a73a8c-1335-5a3a-8533-01fb53e8e297}",
                 "icon": "D:\\Images\\.ico\\debian-linux.png",
                 "name": "gamesrv",
+                "opacity": 90,
                 "suppressApplicationTitle": true,
-                "tabTitle": "gamesrv"
+                "tabTitle": "gamesrv",
+                "useAcrylic": true
             },
             {
                 "commandline": "ssh.exe exit-node",
                 "guid": "{f69c02cf-b937-5d78-8695-ec9d584a0c9f}",
                 "icon": "D:\\Images\\.ico\\debian-linux.png",
                 "name": "exit-node",
+                "opacity": 90,
                 "suppressApplicationTitle": true,
-                "tabTitle": "exit-node"
+                "tabTitle": "exit-node",
+                "useAcrylic": true
             },
             {
                 "commandline": "ssh.exe pikachu",
                 "guid": "{750dd848-2acb-5f45-9204-295bc16941c1}",
                 "icon": "D:\\Images\\.ico\\raspberry-pi.png",
                 "name": "PIkachu",
+                "opacity": 90,
                 "suppressApplicationTitle": true,
-                "tabTitle": "pikachu"
+                "tabTitle": "pikachu",
+                "useAcrylic": true
             },
             {
                 "commandline": "ssh.exe moxxi",
                 "guid": "{bfd6f1f7-8775-5614-b57b-cd6b7af942eb}",
                 "icon": "D:\\Images\\.ico\\proxmox-light.png",
                 "name": "moxxi",
+                "opacity": 90,
                 "suppressApplicationTitle": true,
-                "tabTitle": "moxxi"
+                "tabTitle": "moxxi",
+                "useAcrylic": true
             },
             {
                 "commandline": "ssh.exe pbs",
                 "guid": "{fe528047-d3c6-5bde-8758-c3fc29d9dcfd}",
                 "icon": "D:\\Images\\.ico\\proxmox-backup-server.png",
                 "name": "Proxmox Backup Server",
+                "opacity": 90,
                 "suppressApplicationTitle": true,
-                "tabTitle": "Proxmox Backup Server"
+                "tabTitle": "Proxmox Backup Server",
+                "useAcrylic": true
             },
             {
                 "colorScheme": "Catppuccin Mocha",
