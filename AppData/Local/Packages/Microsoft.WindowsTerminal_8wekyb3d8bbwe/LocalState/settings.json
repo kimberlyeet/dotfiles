@@ -1,10 +1,10 @@
 {
     "$help": "https://aka.ms/terminal-documentation",
     "$schema": "https://aka.ms/terminal-profiles-schema",
-    "actions": 
+    "actions":
     [
         {
-            "command": 
+            "command":
             {
                 "action": "sendInput",
                 "input": "\u0017"
@@ -15,9 +15,9 @@
     "compatibility.allowHeadless": true,
     "copyFormatting": "none",
     "copyOnSelect": false,
-    "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
-    "initialCols": 155,
-    "keybindings": 
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "initialCols": 144,
+    "keybindings":
     [
         {
             "id": "User.sendInput.817164EE",
@@ -28,12 +28,12 @@
             "keys": "ctrl+c"
         },
         {
-            "id": "Terminal.FindText",
-            "keys": "ctrl+shift+f"
-        },
-        {
             "id": "Terminal.PasteFromClipboard",
             "keys": "ctrl+v"
+        },
+        {
+            "id": "Terminal.FindText",
+            "keys": "ctrl+shift+f"
         },
         {
             "id": "Terminal.DuplicatePaneAuto",
@@ -41,11 +41,11 @@
         }
     ],
     "language": "en-US",
-    "newTabMenu": 
+    "newTabMenu":
     [
         {
             "allowEmpty": false,
-            "entries": 
+            "entries":
             [
                 {
                     "icon": null,
@@ -107,20 +107,42 @@
             "type": "separator"
         },
         {
-            "type": "remainingProfiles"
+            "icon": null,
+            "profile": "{845c5ac8-789d-4017-babd-133ee2abe432}",
+            "type": "profile"
+        },
+        {
+            "icon": null,
+            "profile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+            "type": "profile"
+        },
+        {
+            "icon": null,
+            "profile": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+            "type": "profile"
+        },
+        {
+            "type": "separator"
+        },
+        {
+            "icon": null,
+            "profile": "{3ddcf9ab-36b9-432d-aed8-ba1187ee3612}",
+            "type": "profile"
         }
     ],
-    "profiles": 
+    "profiles":
     {
         "defaults": {},
-        "list": 
+        "list":
         [
             {
                 "colorScheme": "Catppuccin Mocha",
                 "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
                 "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
                 "hidden": false,
-                "name": "Windows PowerShell"
+                "name": "Windows PowerShell",
+                "opacity": 90,
+                "useAcrylic": true
             },
             {
                 "closeOnExit": "automatic",
@@ -139,7 +161,7 @@
                 "commandline": "%SystemRoot%\\System32\\cmd.exe /c D:\\Programs\\PATH\\fconv.bat -q -f \"M:\" -m \"M:\\\\!sync\" F:\\\\Download\\\\deemix",
                 "cursorShape": "bar",
                 "experimental.retroTerminalEffect": false,
-                "font": 
+                "font":
                 {
                     "face": "Cascadia Mono",
                     "size": 12
@@ -156,7 +178,7 @@
             },
             {
                 "commandline": "C:\\WINDOWS\\system32\\wsl.exe --distribution-id {f41a5166-8c7a-4029-8320-bb2698a84ee9} --cd ~",
-                "font": 
+                "font":
                 {
                     "face": "JetBrainsMono Nerd Font"
                 },
@@ -164,8 +186,10 @@
                 "hidden": false,
                 "icon": "D:\\Images\\.ico\\linux.png",
                 "name": "Debian WSL",
+                "opacity": 90,
                 "pathTranslationStyle": "wsl",
-                "startingDirectory": "~"
+                "startingDirectory": "~",
+                "useAcrylic": true
             },
             {
                 "guid": "{946a62fd-77c4-5bd5-bf3f-150eda656daa}",
@@ -184,8 +208,10 @@
                 "guid": "{750d3de6-fd8b-5818-93c2-5716a0a65e81}",
                 "icon": "D:\\Images\\.ico\\docker.png",
                 "name": "erinome",
+                "opacity": 90,
                 "suppressApplicationTitle": true,
-                "tabTitle": "erinome"
+                "tabTitle": "erinome",
+                "useAcrylic": true
             },
             {
                 "commandline": "ssh.exe bind9",
@@ -258,10 +284,24 @@
                 "name": "Proxmox Backup Server",
                 "suppressApplicationTitle": true,
                 "tabTitle": "Proxmox Backup Server"
+            },
+            {
+                "colorScheme": "Catppuccin Mocha",
+                "commandline": "\"C:\\Program Files\\PowerShell\\7\\pwsh.exe\" -NoLogo",
+                "font":
+                {
+                    "face": "JetBrainsMono Nerd Font"
+                },
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "hidden": false,
+                "name": "PowerShell",
+                "opacity": 90,
+                "source": "Windows.Terminal.PowershellCore",
+                "useAcrylic": true
             }
         ]
     },
-    "schemes": 
+    "schemes":
     [
         {
             "background": "#1E1E2E",
@@ -287,23 +327,24 @@
             "yellow": "#F9E2AF"
         }
     ],
-    "themes": 
+    "tabWidthMode": "equal",
+    "themes":
     [
         {
             "name": "Catppuccin Mocha",
-            "tab": 
+            "tab":
             {
                 "background": "#1E1E2EFF",
                 "iconStyle": "default",
                 "showCloseButton": "always",
                 "unfocusedBackground": null
             },
-            "tabRow": 
+            "tabRow":
             {
                 "background": "#181825FF",
                 "unfocusedBackground": "#11111BFF"
             },
-            "window": 
+            "window":
             {
                 "applicationTheme": "dark",
                 "experimental.rainbowFrame": false,
