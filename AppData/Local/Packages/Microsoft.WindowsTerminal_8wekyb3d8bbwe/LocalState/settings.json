@@ -28,12 +28,12 @@
             "keys": "ctrl+c"
         },
         {
-            "id": "Terminal.PasteFromClipboard",
-            "keys": "ctrl+v"
-        },
-        {
             "id": "Terminal.FindText",
             "keys": "ctrl+shift+f"
+        },
+        {
+            "id": "Terminal.PasteFromClipboard",
+            "keys": "ctrl+v"
         },
         {
             "id": "Terminal.DuplicatePaneAuto",
@@ -144,7 +144,8 @@
                 "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
                 "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
                 "hidden": false,
-                "name": "Windows PowerShell"
+                "name": "Windows PowerShell",
+                "tabColor": "#174965"
             },
             {
                 "closeOnExit": "automatic",
@@ -152,7 +153,8 @@
                 "experimental.retroTerminalEffect": false,
                 "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
                 "hidden": false,
-                "name": "Command Prompt"
+                "name": "Command Prompt",
+                "tabColor": "#554F4B"
             },
             {
                 "altGrAliasing": true,
@@ -182,105 +184,105 @@
                 {
                     "face": "JetBrainsMono Nerd Font"
                 },
-                "tabColor": "#505D94",
                 "guid": "{845c5ac8-789d-4017-babd-133ee2abe432}",
                 "hidden": false,
                 "icon": "D:\\Images\\.ico\\linux.png",
                 "name": "Debian WSL",
                 "pathTranslationStyle": "wsl",
-                "startingDirectory": "~"
+                "startingDirectory": "~",
+                "tabColor": "#505D94"
             },
             {
                 "commandline": "ssh.exe erinome",
-                "tabColor": "#225A93",
                 "guid": "{750d3de6-fd8b-5818-93c2-5716a0a65e81}",
                 "icon": "D:\\Images\\.ico\\docker.png",
                 "name": "erinome",
                 "suppressApplicationTitle": true,
+                "tabColor": "#225A93",
                 "tabTitle": "erinome"
             },
             {
                 "commandline": "ssh.exe bind9",
-                "tabColor": "#385B70",
                 "guid": "{490f24e5-20c4-5fca-b2c9-42056c1c4471}",
                 "icon": "D:\\Images\\.ico\\debian-linux.png",
                 "name": "bind9",
                 "suppressApplicationTitle": true,
+                "tabColor": "#385B70",
                 "tabTitle": "bind9"
             },
             {
                 "commandline": "ssh.exe pihole42",
-                "tabColor": "#843961",
                 "guid": "{3879c3f1-1a59-5985-a594-e8ea56e71ae0}",
                 "icon": "D:\\Images\\.ico\\debian-linux.png",
                 "name": "pihole42",
                 "suppressApplicationTitle": true,
+                "tabColor": "#843961",
                 "tabTitle": "pihole42"
             },
             {
-                "commandline": "ssh.exe truenas",
                 "background": "#17262F",
-                "tabColor": "#14656A",
+                "commandline": "ssh.exe truenas",
                 "guid": "{6a3689eb-5981-580a-9f5e-4e8c621bc9df}",
                 "icon": "D:\\Images\\.ico\\truenas.png",
                 "name": "TrueNAS",
                 "suppressApplicationTitle": true,
+                "tabColor": "#14656A",
                 "tabTitle": "truenas"
             },
             {
                 "commandline": "ssh.exe actions-runner",
-                "tabColor": "#336646",
                 "guid": "{1d083a7f-7533-51d8-92c6-2277fbfcfa66}",
                 "icon": "D:\\Images\\.ico\\debian-linux.png",
                 "name": "actions-runner",
                 "suppressApplicationTitle": true,
+                "tabColor": "#336646",
                 "tabTitle": "actions-runner"
             },
             {
                 "commandline": "ssh.exe gamesrv",
-                "tabColor": "#583D92",
                 "guid": "{80a73a8c-1335-5a3a-8533-01fb53e8e297}",
                 "icon": "D:\\Images\\.ico\\debian-linux.png",
                 "name": "gamesrv",
                 "suppressApplicationTitle": true,
+                "tabColor": "#583D92",
                 "tabTitle": "gamesrv"
             },
             {
                 "commandline": "ssh.exe exit-node",
-                "tabColor": "#4C5061",
                 "guid": "{f69c02cf-b937-5d78-8695-ec9d584a0c9f}",
                 "icon": "D:\\Images\\.ico\\debian-linux.png",
                 "name": "exit-node",
                 "suppressApplicationTitle": true,
+                "tabColor": "#4C5061",
                 "tabTitle": "exit-node"
             },
             {
                 "commandline": "ssh.exe pikachu",
-                "tabColor": "#826018",
                 "guid": "{750dd848-2acb-5f45-9204-295bc16941c1}",
                 "icon": "D:\\Images\\.ico\\raspberry-pi.png",
                 "name": "PIkachu",
                 "suppressApplicationTitle": true,
+                "tabColor": "#826018",
                 "tabTitle": "pikachu"
             },
             {
-                "commandline": "ssh.exe moxxi",
                 "background": "#2A2022",
-                "tabColor": "#99491F",
+                "commandline": "ssh.exe moxxi",
                 "guid": "{bfd6f1f7-8775-5614-b57b-cd6b7af942eb}",
                 "icon": "D:\\Images\\.ico\\proxmox-light.png",
                 "name": "moxxi",
                 "suppressApplicationTitle": true,
+                "tabColor": "#703B24",
                 "tabTitle": "moxxi"
             },
             {
-                "commandline": "ssh.exe pbs",
                 "background": "#291D2C",
-                "tabColor": "#8B354B",
+                "commandline": "ssh.exe pbs",
                 "guid": "{fe528047-d3c6-5bde-8758-c3fc29d9dcfd}",
                 "icon": "D:\\Images\\.ico\\proxmox-backup-server.png",
                 "name": "Proxmox Backup Server",
                 "suppressApplicationTitle": true,
+                "tabColor": "#8B354B",
                 "tabTitle": "Proxmox Backup Server"
             },
             {
@@ -289,11 +291,11 @@
                 {
                     "face": "JetBrainsMono Nerd Font"
                 },
-                "tabColor": "#724D99",
                 "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
                 "hidden": false,
                 "name": "PowerShell",
-                "source": "Windows.Terminal.PowershellCore"
+                "source": "Windows.Terminal.PowershellCore",
+                "tabColor": "#724D99"
             }
         ]
     },
