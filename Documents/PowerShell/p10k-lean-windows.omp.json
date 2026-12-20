@@ -1,0 +1,121 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "version": 4,
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "segments": [
+        {
+          "type": "path",
+          "style": "plain",
+          "foreground": "#0087AF",
+          "template": "{{ .Path }}{{ if not .Writable }} <#D7AF00></>{{ end }} ",
+          "options": {
+            "style": "powerlevel",
+            "max_width": 80,
+            "home_icon": "~",
+            "folder_separator_icon": "/",
+            "edge_format": "<#00AFFF><b>%s</b></>",
+            "gitdir_format": "<#00AFFF><b>%s</b></>"
+          }
+        },
+        {
+          "type": "git",
+          "style": "plain",
+          "foreground": "#5FD700",
+          "template": "{{ .HEAD }}{{ with .Commit }}{{ if regexMatch \"(^|[^[:alnum:]])(wip|WIP)([^[:alnum:]]|$)\" .Subject }} <#D7AF00>wip</>{{ end }}{{ end }}{{ if or .Behind .Ahead }} {{ if .Behind }}⇣{{ .Behind }}{{ end }}{{ if .Ahead }}⇡{{ .Ahead }}{{ end }}{{ end }}{{ if or .PushBehind .PushAhead }} {{ if .PushBehind }}⇠{{ .PushBehind }}{{ end }}{{ if .PushAhead }}⇢{{ .PushAhead }}{{ end }}{{ end }}{{ if .StashCount }} *{{ .StashCount }}{{ end }}{{ $conflicts := max .Working.Unmerged .Staging.Unmerged }}{{ if $conflicts }} <#FF0000>~{{ $conflicts }}</>{{ end }}{{ $staged := add .Staging.Added .Staging.Modified .Staging.Deleted }}{{ if $staged }} <#D7AF00>+{{ $staged }}</>{{ end }}{{ $unstaged := add .Working.Added .Working.Modified .Working.Deleted }}{{ if $unstaged }} <#D7AF00>!{{ $unstaged }}</>{{ end }}{{ if .Working.Untracked }} <#00AFFF>?{{ .Working.Untracked }}</>{{ end }} ",
+          "options": {
+            "branch_icon": "",
+            "commit_icon": "@",
+            "tag_icon": "#",
+            "merge_icon": "merge ",
+            "rebase_icon": "rebase ",
+            "cherry_pick_icon": "cherry-pick ",
+            "revert_icon": "revert ",
+            "untracked_modes": {
+              "*": "all"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "right",
+      "overflow": "hide",
+      "segments": [
+        {
+          "type": "executiontime",
+          "style": "plain",
+          "foreground": "#87875F",
+          "template": "took {{ .FormattedMs }} ",
+          "options": {
+            "threshold": 3000,
+            "style": "round"
+          }
+        },
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#5FAF00",
+          "template": "{{ if gt .Jobs 0 }} {{ end }}"
+        },
+        {
+          "type": "python",
+          "style": "plain",
+          "foreground": "#00AFAF",
+          "template": "{{ if .Venv }}{{ .Venv }} {{ end }}",
+          "options": {
+            "display_mode": "environment",
+            "display_default": false,
+            "fetch_version": false,
+            "home_enabled": true
+          }
+        },
+        {
+          "type": "session",
+          "style": "plain",
+          "foreground": "#D7AF87",
+          "template": "{{ if or .Root .SSHSession }}{{ .UserName }}@{{ .HostName }} {{ end }}",
+          "foreground_templates": [
+            "{{ if .Root }}#D7AF00{{ end }}"
+          ]
+        },
+        {
+          "type": "time",
+          "style": "plain",
+          "foreground": "#5F8787",
+          "template": "{{ .CurrentDate | date .Format }}",
+          "options": {
+            "time_format": "15:04:05"
+          }
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#AF00FF",
+          "template": "❯ ",
+          "foreground_templates": [
+            "{{ if ne .Code 0 }}#FF0000{{ end }}"
+          ]
+        }
+      ]
+    }
+  ],
+  "transient_prompt": {
+    "background": "transparent",
+    "foreground": "#AF00FF",
+    "foreground_templates": [
+      "{{ if ne .Code 0 }}#FF0000{{ end }}"
+    ],
+    "template": "❯ "
+  }
+}
