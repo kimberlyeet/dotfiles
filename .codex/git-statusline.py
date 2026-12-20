@@ -120,6 +120,7 @@ USD_TO_EUR = 0.92
 COMPACT_PERCENT = 95  # Approximate threshold relative to the displayed window.
 GIT_REFRESH_SECONDS = 5
 RATE_SECONDS = 300
+CACHE_WARNING_SECONDS = {'5m': 60, '1h': 300}
 # GPT-6.2 Sol standard USD per million: uncached, read, write, output.
 SOL_RATES = (2.0, 0.10, 2.50, 10.0)
 
@@ -141,6 +142,52 @@ def duration(seconds):
     if minutes >= 60:
         return f'{minutes // 60}h {minutes % 60:02d}m'
     return f'{minutes}m' if minutes else 'now'
+
+
+def cache_segment(usage, thread):
+    now = time.time()
+    cache = {}
+    for candidate in (
+        usage.get('prompt_cache'),
+        thread.get('prompt_cache'),
+        usage.get('cache'),
+        thread.get('cache'),
+    ):
+        if isinstance(candidate, dict):
+            cache = candidate
+            break
+
+    total = usage.get('total') or {}
+    inputs = total.get('total_input_tokens')
+    cached = total.get('cache_read_input_tokens')
+    hit = cache.get('hit_ratio')
+    if number(hit) and 1 < hit <= 100:
+        hit /= 100
+    if not (number(hit) and 0 <= hit <= 1):
+        if number(inputs) and inputs > 0 and number(cached):
+            hit = max(0, min(1, cached / inputs))
+        else:
+            hit = None
+
+    has_hit = hit is not None
+    label = f'Cache {hit:.0%}' if has_hit else 'Cache'
+    color = 'success' if has_hit and hit >= 0.8 else 'metadata'
+    expires = cache.get('expires_at')
+    has_expiry = number(expires) and expires > 0
+
+    if (has_expiry and expires <= now) or (
+        cache.get('warm') is False and (has_expiry or cache.get('caching_observed') is True)
+    ):
+        return styled(f'{label} (COLD)', 'danger')
+    if not has_expiry:
+        return styled(label, color) if has_hit else ''
+
+    remaining_seconds = expires - now
+    minutes, seconds = divmod(math.ceil(remaining_seconds), 60)
+    threshold = CACHE_WARNING_SECONDS.get(cache.get('ttl'), CACHE_WARNING_SECONDS['1h'])
+    if remaining_seconds <= threshold:
+        color = 'warning'
+    return styled(f'{label} ({minutes:02d}:{seconds:02d})', color)
 
 
 def age(seconds):
@@ -404,11 +451,9 @@ def render(state):
         reset = quota.get('resets_at')
         if number(reset) and reset>time.time(): label += f' ↻ {duration(reset-time.time())}'
         bottom.append(styled(label, 'danger' if left<=10 else 'warning' if left<=25 else 'success'))
-    total = usage.get('total') or {}
-    inputs, cached = total.get('total_input_tokens'), total.get('cache_read_input_tokens')
-    if number(inputs) and inputs>0 and number(cached):
-        hit = max(0, min(100, 100*cached/inputs))
-        bottom.append(styled(f'Cache {hit:.0f}%', 'success' if hit>=80 else 'metadata'))
+    cache = cache_segment(usage, thread)
+    if cache:
+        bottom.append(cache)
     if rate is not None:
         bottom.append(styled(f'Burn ~€{rate:.2f}/min', 'burn'))
     elif number((usage.get('cost') or {}).get('total_cost_usd')) or model.get('id')=='gpt-6.2-sol':
