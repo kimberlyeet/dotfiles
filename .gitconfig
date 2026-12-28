@@ -6,13 +6,32 @@
 [user]
 	name = Kimberly
 	email =
-	signingkey =
+	signingkey = /home/kimmy/.ssh/kim.pub
+[init]
+    defaultBranch = main
+[credential "https://github.com"]
+    helper =
+    helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+    helper =
+    helper = !/usr/bin/gh auth git-credential
+[credential "https://git.leeks.me"]
+    oauthClientId = a4792ccc-144e-407e-86c9-5e7d8d9c3269
+    oauthAuthURL = /login/oauth/authorize
+    oauthTokenURL = /login/oauth/access_token
+    helper =
+    helper = /mnt/c/Program\\ Files/Git/ucrt64/libexec/git-core/git-credential-wincred.exe
+    helper = oauth
+[http "https://git.leeks.me"]
+    version = HTTP/2
+[push]
+    autoSetupRemote = true
 [gpg]
 	format = ssh
+[gpg "ssh"]
+    program = /usr/bin/ssh-keygen
+    allowedSignersFile = /home/kimmy/.ssh/allowed_signers
 [commit]
     gpgsign = true
-[credential "https://git.leeks.me"]
-	provider = generic
-	username = kim
-[credential]
-	helper = store
+[tag]
+    gpgsign = true
