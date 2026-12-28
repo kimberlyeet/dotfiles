@@ -8,7 +8,7 @@ Component | Config
 --- | ---
 Zsh | [oh-my-zsh](.zshrc)
 Prompt | [Powerlevel10k](.p10k.zsh)
-PowerShell | [profile & oh my posh](Documents/PowerShell)
+PowerShell 7 | [profile & oh my posh](Documents/PowerShell)
 Git | [.gitconfig](.gitconfig)
 Windows Terminal | [settings.json](AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json)
 VSCode | [settings.json](AppData/Roaming/Code/User/settings.json)
