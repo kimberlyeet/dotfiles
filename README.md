@@ -23,17 +23,13 @@ zsh git curl wget eza neovim git gh python3 bat ripgrep fd fzf fastfetch
 
 ## Quick set up of a new linux profile:
 
-This sets zsh as default shell, installs oh-my-zsh, clones powerlevel10k and applies my configs:
+This sets zsh as default shell, installs oh-my-zsh, clones powerlevel10k and applies my config files:
 
 > [!WARNING]
 > These are my personal dotfiles. Installation will overwrite existing configuration files and does include machine-specific Git settings.
 
 ```bash
-chsh -s $(which zsh) $USER \
-  && curl -f https://raw.githubusercontent.com/kimberlyeet/dotfiles/refs/heads/main/.gitconfig > $HOME/.gitconfig \
-  && sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" "" --unattended \
-  && git clone --depth=1 https://github.com/romkatv/powerlevel10k.git "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k" \
-  && curl -f https://raw.githubusercontent.com/kimberlyeet/dotfiles/refs/heads/main/.zshrc > $HOME/.zshrc \
-  && curl -f https://raw.githubusercontent.com/kimberlyeet/dotfiles/refs/heads/main/.p10k.zsh > $HOME/.p10k.zsh \
-  && zsh
+git clone https://github.com/kimberlyeet/dotfiles.git ~/.dotfiles \
+  && cd ~/.dotfiles \
+  && ./install.sh
 ```
