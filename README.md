@@ -18,10 +18,10 @@ Codex | [settings & hooks](.codex)
 ## My default packages?
 
 ```bash
-zsh git curl wget eza neovim git gh python3 bat ripgrep fd fzf fastfetch
+zsh curl wget eza neovim git python3 bat ripgrep fd fzf fastfetch
 ```
 
-## Quick set up of a new linux profile:
+## Quick setup of a new Linux profile:
 
 This sets zsh as default shell, installs oh-my-zsh, clones powerlevel10k and applies my config files:
 
