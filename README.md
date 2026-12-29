@@ -28,8 +28,22 @@ This sets zsh as default shell, installs oh-my-zsh, clones powerlevel10k and app
 > [!WARNING]
 > These are my personal dotfiles. Installation will overwrite existing configuration files and does include machine-specific Git settings.
 
+### Fresh install:
+
 ```bash
 git clone https://github.com/kimberlyeet/dotfiles.git ~/.dotfiles \
-  && cd ~/.dotfiles \
-  && ./install.sh
+  && ~/.dotfiles/install.sh
+```
+
+### Update and reapply:
+
+```bash
+git -C ~/.dotfiles pull --ff-only \
+  && ~/.dotfiles/install.sh
+```
+
+### Reapply existing configuration:
+
+```bash
+~/.dotfiles/install.sh
 ```
